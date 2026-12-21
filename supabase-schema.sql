@@ -407,3 +407,6 @@ $$;
 revoke all on function public.get_admin_analytics(timestamptz,timestamptz) from public;
 grant execute on function public.get_admin_analytics(timestamptz,timestamptz) to authenticated;
 notify pgrst, 'reload schema';
+
+-- Home video playlist
+alter table public.site_settings add column if not exists home_videos jsonb not null default '[]'::jsonb;

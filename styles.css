@@ -82,3 +82,25 @@
 .intro{padding-top:46px;padding-bottom:46px;gap:20px}
 .intro>p{font-size:clamp(19px,2.2vw,28px);line-height:1.35}
 @media(max-width:760px){.intro{padding:38px 7%;gap:10px}.intro>p{font-size:21px;line-height:1.35}}
+
+.contact{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+.video-stage{aspect-ratio:16/9;background:var(--green);color:var(--cream);display:grid;place-items:center;overflow:hidden;border-radius:4px}
+.video-stage video{width:100%;height:100%;object-fit:contain;background:#17251b}
+.video-stage p{padding:20px;text-align:center}
+.video-playlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.video-playlist button,.video-admin-row button{border:1px solid var(--line);background:transparent;color:var(--green);padding:8px 12px;cursor:pointer}
+.video-playlist button[aria-pressed=true]{background:var(--green);color:white}
+.video-admin-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding:12px 0}
+.video-admin-row b{flex:1 1 100%}
+.video-admin-row .form-message:empty{display:none}
+.admin-tabs{flex-wrap:wrap;row-gap:12px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+
+.contact{align-items:start}
+.contact-details{align-self:start}
+.video-playlist:has(button:only-child){display:none}
+.video-playlist:empty{display:none}
+.video-playlist{gap:10px}
+.video-playlist button{width:12px;height:12px;padding:0;border-radius:50%;border:1px solid var(--green);background:transparent}
+.video-playlist button[aria-pressed=true]{background:var(--green)}
+.video-playlist button:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
